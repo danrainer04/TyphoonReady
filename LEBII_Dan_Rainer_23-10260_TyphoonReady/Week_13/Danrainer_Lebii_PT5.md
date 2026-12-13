@@ -16,7 +16,7 @@
 | Task | PT5 |
 | Date | December 5, 2026; revised 13 December 2026 |
 | Build | `Danrainer_Lebii_PT5.apk`, 41,289,245 bytes, built 27 September 2026 |
-| Commit | `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` on main; no tag |
+| Commit | `89b06c7` on main, tagged `v1.0`; the APK was built from `9a3b2fc` |
 
 ---
 
@@ -29,22 +29,23 @@
 | Engine | Unity 6000.6.2f1, URP 17.6.0, C# |
 | Platforms | Android (primary), portrait; editor on Windows |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Branch and tag | main, no tag |
-| Commit ID | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Branch and tag | main, tagged v1.0 (89b06c7) |
+| Commit ID | 89b06c7, the commit tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
 | Build | Danrainer_Lebii_PT5.apk, 41,289,245 bytes, debug-signed, minSdk 26, ARM64, version 1.0, version code 1 |
 | SHA-256 | c305f50df9962851050ab3724cd7f8f8d4dc01b895af75f074583fd306fef562 |
 
 The APK was built on 27 September 2026 at 21:45, before the Week 15 end-screen fix and the Week 16
 HUD change, and it cannot be re-exported because Android build support is not installed on the
-development machine. Every APK in this submission is that one file. The source in the working tree is
+development machine. Every APK in this submission is that one file. The source in commit 89b06c7 is
 newer than the build, and this report says which is which.
 
 ## Project Origin
 
-Typhoon Ready is an individual project built for this module and for no competition. The repository
-holds one commit, 9a3b2fc, dated 23 September 2026. Everything since then - the Week 15 fix, the
-Week 16 optimisation and the documents in Weeks 13 to 18 - is in the working tree and uncommitted.
-There is no tag, so the repository does not pin this build.
+Typhoon Ready is an individual project built for this module and for no competition. The project is
+versioned on main. The APK was built from commit 9a3b2fc, dated 23 September 2026. The source as it
+stands - the Week 15 end-screen fix, the Week 16 HUD change, the three-rung ladder, the level select
+screen and the scoreboard - is committed as 89b06c7 and tagged v1.0, so the repository pins the source
+as well as the build.
 
 The game is a memory card game about packing a typhoon survival kit: eight cards, six supplies, two
 decoys, a clock that shortens across three storm waves, and a one-line reason on every card, shown
@@ -204,11 +205,12 @@ HUD string work. No correction to an earlier record was needed for this report.
 
 Link: https://github.com/danrainer04/TyphoonReady
 
-Commit ID: 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1
+Commit ID: 89b06c7, tagged v1.0. The APK that ships with this submission was built from
+9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 on 23 September 2026.
 
-The repository has one commit from 23 September 2026 and no tag. The fixes described above are in the
-working tree and not in that commit, so a reader who clones the repository gets the September state
-of the project.
+The fixes described above are committed as 89b06c7 and pinned by the v1.0 tag, so a reader who clones
+the repository and checks out v1.0 gets the source these documents describe. That source is newer than
+the 27 September APK, which still carries the September state of the project.
 
 ## AI and Assistance Disclosure
 

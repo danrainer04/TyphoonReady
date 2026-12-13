@@ -10,7 +10,7 @@
 | University | University of La Salette, Inc. |
 | Date | December 13, 2026 |
 | Version | 1.0, Android version code 1 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
@@ -24,8 +24,8 @@
 | Engine | Unity 6000.6.2f1, C#, URP 17.6.0, Input System 1.20.0 |
 | Platforms | Android (primary), portrait, minSdk 26, arm64 |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Branch and tag | main, no tag |
-| Commit ID | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Branch and tag | main, tagged v1.0 (89b06c7) |
+| Commit ID | 89b06c7, the commit tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
 | Version and build | 1.0, Android version code 1 |
 
 ## Project Origin
@@ -34,11 +34,12 @@ Typhoon Ready was written for MOBILE DEV 002 as an individual project, in Unity,
 engine the module's resources name. It is not a team entry, it has no earlier life in another
 engine, and there is no shared contribution to disentangle.
 
-The repository holds a single commit, 9a3b2fc "Initial check-in", dated 23 September 2026.
-Everything since then - the eleven scripts, the five scenes, the project settings and the weekly
-submission folders - is in the working tree and is not committed. That matters to anyone reading
-this document: the commit does not identify the code described here. The per-week documents in
-Weeks 14 to 18 are the record of what changed.
+The project is versioned on main. The commit the 27 September APK was built from is 9a3b2fc
+"Initial check-in", dated 23 September 2026. The source this document describes - the eleven
+scripts, the five scenes, the project settings and the six weekly submission folders - is committed
+as 89b06c7 and tagged v1.0, so the code a marker checks out matches the code described here. The APK
+remains the older 27 September file; the per-week documents in Weeks 14 to 18 are the record of what
+changed.
 
 ## Concept and Theme
 
@@ -252,7 +253,8 @@ not a phone, so the numbers compare the two passes with each other and nothing e
 7. The rain video on the main menu has no audio.
 8. Portrait only. Unusual aspect ratios are letterboxed rather than reflowed.
 9. `SampleScene` is still listed in the build settings, disabled and unused.
-10. One commit and no release tag, so the repository does not pin this build.
+10. No Android package name: the bundle identifier is defined for Standalone only and `companyName`
+    is still `DefaultCompany`, so an Android build would show Unity's default name on the device.
 11. The "ALL LEVELS UNLOCKED" footer on the level select is gold text over a bright illustration,
     and it reads poorly over the brightest part of the water. Recorded, not fixed.
 

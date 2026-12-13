@@ -17,15 +17,15 @@
 | Date | December 6, 2026; revised 13 December 2026 |
 | Task | PA2 self-assessment and reflection |
 | Game | Typhoon Ready, version 1.0 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
 ## Project and Work Completed
 
 Project identification: Typhoon Ready. Theme: disaster preparedness - a typhoon survival kit.
-Week 18. Build version 1.0. Branch main. Commit ID:
-9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1. No tag exists.
+Week 18. Build version 1.0. Branch main. Commit ID: 89b06c7, tagged v1.0. The APK was built from
+9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 on 27 September 2026.
 
 Work completed: the PA2 package, the technical report, the user guide, the evidence index, the
 originality declaration, the presentation and this reflection. No gameplay rule changed after the
@@ -56,9 +56,11 @@ code, so the test suite had to read the scene rather than the data. A prefab plu
 supplies and two decoys would have made the board data, and the tests would have been able to ask
 the data whether the board was right.
 
-I would also commit more than once. That is not a technical decision in the same sense, but it
-costs the same kind of time: the repository has a single commit from 23 September, so nothing in
-the last three months has a history I can point at.
+I would also commit more than once. That is not a technical decision in the same sense, but it costs
+the same kind of time: the repository held a single commit from 23 September, so nothing in the last
+three months had a history I could point at. I fixed that on the last day - the project is committed
+as 89b06c7 and tagged v1.0, so a marker has something to check out - but the weekly history inside
+those three months was never written and cannot be recovered.
 
 ## What limitation is most important to acknowledge?
 
@@ -72,8 +74,8 @@ pretend the editor numbers answer them.
 ## What did I learn about my own development process across Weeks 14 to 18?
 
 That the documents became the record instead of the repository. Because the work stayed in the
-working tree, each week's folder is where a change can be found: which test ran, what it found,
-what I changed and what it cost. Git would have done that for free and I did not use it.
+working tree, each week's folder is where a change can be found: which test ran, what it found, what
+I changed and what it cost. Git would have done that for free, and I only used it at the very end.
 
 The second thing is about how much of the work was drafted with an assistant. The test suite, the
 profiling harness, two of the fixes and most of the prose came that way. That is disclosed
@@ -89,12 +91,14 @@ written down with its logs, and every number in these documents can be traced to
 to 17.
 
 Incomplete or weak: no phone test, no participant playtesting, the font and the art have no
-recorded licence, the cards are hand-duplicated, and there is one commit and no tag.
+recorded licence, and the cards are hand-duplicated. The single-commit problem is closed as of
+the v1.0 tag, but it was closed at the deadline rather than built up week by week.
 
 ## Next Action
 
-Install the 27 September build on a phone and record one timed run of the demonstration sequence,
-then commit the working tree and tag v1.0 so the repository pins the build that the tag names.
+Install the 27 September build on a phone and record one timed run of the demonstration sequence.
+The repository half of this action is done: the project is committed as 89b06c7 and tagged v1.0, so
+there is a tag to check out. The tag names the source, not the 27 September APK.
 
 ## Disclosure and Declaration
 

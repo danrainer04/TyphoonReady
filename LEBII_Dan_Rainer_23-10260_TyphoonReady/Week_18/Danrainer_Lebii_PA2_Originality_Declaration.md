@@ -14,14 +14,14 @@
 | Date | December 6, 2026 |
 | Task | PA2 Complete Thematic Mobile Game Demonstration and Defense |
 | Game | Typhoon Ready |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
 ## Declaration
 
-Game: Typhoon Ready. Repository: https://github.com/danrainer04/TyphoonReady. Commit
-9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 on main. No tag is recorded, because none was made.
+Game: Typhoon Ready. Repository: https://github.com/danrainer04/TyphoonReady. Commit 89b06c7 on main,
+tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 on 27 September 2026.
 
 I, Dan Rainer P. Lebii, declare that:
 

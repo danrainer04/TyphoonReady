@@ -9,9 +9,9 @@
 | Engine | Unity 6000.6.2f1 (revision `770e33f6875c`) |
 | Language | C# |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Commit documented | `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` |
+| Commit documented | `89b06c7`, tagged `v1.0`; the APK was built from `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` |
 | Version | 1.0 |
-| Date | December 5, 2026 |
+| Date | December 5, 2026; revised 13 December 2026 |
 
 ---
 

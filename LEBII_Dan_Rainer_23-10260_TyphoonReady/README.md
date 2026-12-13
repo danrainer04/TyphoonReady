@@ -9,7 +9,7 @@
 | Engine | Unity 6000.6.2f1, C#, URP 17.6.0, Input System 1.20.0 |
 | Repository | https://github.com/danrainer04/TyphoonReady |
 | Version | 1.0 |
-| Current commit ID | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Current commit ID | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
 | Last updated | December 13, 2026 |
 
 ## The game

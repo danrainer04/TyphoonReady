@@ -10,7 +10,7 @@
 | University | University of La Salette, Inc. |
 | Date | December 13, 2026 |
 | Version | 1.0, Android version code 1 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
@@ -24,8 +24,8 @@
 | Engine | Unity 6000.6.2f1, C#, URP 17.6.0, Input System 1.20.0 |
 | Platforms | Android (primary), portrait, minSdk 26, arm64 |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Branch and tag | main, no tag. The release is not tagged. |
-| Commit ID | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Branch and tag | main, tagged v1.0 (89b06c7) |
+| Commit ID | 89b06c7, the commit tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
 | Version and build | 1.0, Android version code 1 |
 | Build | Danrainer_Lebii_PA2.apk, 41,289,245 bytes, debug-signed, arm64, built 27 September 2026 |
 | Build SHA-256 | c305f50df9962851050ab3724cd7f8f8d4dc01b895af75f074583fd306fef562 |
@@ -63,7 +63,7 @@ Every document is also supplied as Markdown beside the PDF.
 
 | Item | Status |
 |---|---|
-| Repository commit recorded | Partly. One commit, 9a3b2fc. No tag, and the current code is uncommitted |
+| Repository commit recorded | Yes. The project is committed as 89b06c7 on main and tagged v1.0; the APK was built from 9a3b2fc |
 | Installable build | Present. The 27 September APK; not rebuilt after the Week 15 and Week 16 fixes, and it does not contain the levels or the scoreboard |
 | Documentation and evidence index | Done, with paths into Weeks 14 to 17 |
 | Credits, licences and disclosure records | Partly. AI use is disclosed; the GomePixel font and the art have no recorded licence |
@@ -110,8 +110,8 @@ screen with PLAY and HOW TO PLAY only.
 |---|---|
 | Link | https://github.com/danrainer04/TyphoonReady |
 | Branch | main |
-| Commit | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
-| Final tag | None. There is no tag to check out. |
+| Commit | 89b06c7 on main; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Final tag | v1.0, annotated, on 89b06c7 |
 | Version | 1.0 |
 
 To run the game from source: open the folder in Unity 6000.6.2f1, open

@@ -13,7 +13,7 @@
 | Student | Dan Rainer P. Lebii, BSIT 4A |
 | Course | MOBILE DEV 002 Advanced Mobile Application Development |
 | Week | 17, final refinement and release candidate |
-| Version | 1.0, commit 9a3b2fc, no release tag |
+| Version | 1.0, commit 89b06c7, tagged v1.0; the APK was built from 9a3b2fc |
 | Date | December 6, 2026; revised 13 December 2026 |
 
 ---
@@ -35,10 +35,12 @@ package name of its own: the bundle identifier is defined for Standalone only, a
 name is still the Unity default. I had never looked. A release is supposed to have a name the
 device can see, and this one does not.
 
-The repository has one commit, from 23 September, and no tag. Everything from Week 14 onward -
-the scripts, the scenes, the project settings, all six submission folders - is sitting in the
-working tree uncommitted. So the commit id I have been quoting all semester describes a project
-that no longer exists. A release is supposed to be checkable, and this one is not.
+The repository had one commit, from 23 September, and no tag. Everything from Week 14 onward - the
+scripts, the scenes, the project settings, all six submission folders - was sitting in the working
+tree uncommitted, so the commit id I had been quoting all semester described a project that no
+longer existed. That one I did fix: the whole project is now committed as 89b06c7 on main and
+tagged v1.0, so a marker can check out the code these documents describe. The 27 September APK
+still predates it. The package name is a separate matter and is still missing.
 
 Those two findings are worth more to me than a feature would have been, because neither would
 have surfaced while I was still calling the game a prototype.

@@ -16,7 +16,7 @@
 | Task | SA5 |
 | Date | December 5, 2026; revised 13 December 2026 |
 | Build | `Danrainer_Lebii_PT5.apk`, built 27 September 2026 |
-| Commit | `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` on main; no tag |
+| Commit | `89b06c7` on main, tagged `v1.0`; the APK was built from `9a3b2fc` |
 
 ---
 
@@ -29,16 +29,17 @@
 | Engine | Unity 6000.6.2f1, URP 17.6.0, C# |
 | Platforms | Android (primary), portrait; editor on Windows |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Branch and tag | main, no tag |
-| Commit ID | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Branch and tag | main, tagged v1.0 (89b06c7) |
+| Commit ID | 89b06c7, the commit tagged v1.0; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
 | Build | Danrainer_Lebii_PT5.apk, 41,289,245 bytes, built 27 September 2026, debug-signed, minSdk 26, ARM64 |
 
 ## Project Origin
 
-Typhoon Ready is an individual project built for this module. The repository holds one commit,
-9a3b2fc, dated 23 September 2026, and no tag; everything built since is in the working tree. The APK
-is from 27 September and predates the Week 15 and Week 16 changes, because Android build support is
-not installed on the development machine.
+Typhoon Ready is an individual project built for this module. The APK was built from commit 9a3b2fc,
+dated 23 September 2026. The source as it stands, including the Week 15 fix, the Week 16
+optimisation and the level ladder, is committed as 89b06c7 and tagged v1.0. The APK itself is from
+27 September and predates the Week 15 and Week 16 changes, because Android build support is not
+installed on the development machine.
 
 The game takes a theme that the module's other options do not: disaster preparedness in the
 Philippines, where a typhoon season is a routine fact rather than a hypothetical. The design decision
@@ -208,7 +209,7 @@ offline design.
 Completed after the build: the Week 15 end-screen fix, which stops the screen reporting TIME: 1 on a
 run whose clock reached zero; the Week 16 HUD change, which stops the HUD building three strings every
 frame; and the Week 17 feature freeze, which stopped new features so the documents could match the
-game. Since then the working tree has also gained the three-wave ladder, the level select scene, the
+game. Since then the source has also gained the three-wave ladder, the level select scene, the
 scoreboard with a RESET, the supply-request combo, score pop-ups, the clock tick and the cut-out card
 faces. None of that is in the 27 September APK.
 

@@ -10,13 +10,13 @@
 | University | University of La Salette, Inc. |
 | Date | December 13, 2026 |
 | Version | 1.0, Android version code 1 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
-Version 1.0, commit 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1. Paths are relative to the
-submission folder. Where a row says "working tree", the file is not in the commit; it is one of the
-uncommitted changes this package is about.
+Version 1.0, committed as 89b06c7 and tagged v1.0. Paths are relative to the submission folder, and
+every file named below is committed in that commit. The APK that ships in the weekly folders was built
+from 9a3b2fc on 27 September and predates this source.
 
 Every screenshot named below was re-captured in editor play mode on 13 December 2026 from the
 current source, so the pictures show the current build. They are not captures of the 27 September
@@ -53,7 +53,7 @@ The four `Week_18: Figures/ug*.png` images are 560-wide reductions of 1080x1920 
 
 | Commit or file | What to explain |
 |---|---|
-| 9a3b2fc | The only commit: the project as it was on 23 September, not as it is now |
+| 89b06c7 | The delivery commit, tagged v1.0: the project as it stands |
 | Working tree, `GameManager.TimeUp()` | Why the end screen said TIME: 1, and why refreshing the HUD inside `TimeUp()` is the fix |
 | Working tree, `GameManager.UpdateUI()` | Why formatting three strings every frame was waste, and how the shown-value cache avoids it |
 | `CardFlip`, `cardsLocked` and `playerChoosingCard` | Why two static flags are enough to stop a double tap, and why `Awake` resets them |

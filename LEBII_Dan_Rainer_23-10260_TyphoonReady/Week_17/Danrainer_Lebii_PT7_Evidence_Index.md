@@ -10,7 +10,7 @@
 | University | University of La Salette, Inc. |
 | Date | December 13, 2026 |
 | Version | 1.0, Android version code 1 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 
 ---
 
@@ -20,9 +20,9 @@ Every claim in the PT7 report and the technical documentation has a file behind 
 relative to this submission folder, so `Week_15/Evidence/test_logs_final/summary.tsv` is the
 file at `LEBII_Dan_Rainer_23-10260_TyphoonReady/Week_15/Evidence/test_logs_final/summary.tsv`.
 
-Version 1.0, commit 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1. The repository has one commit and
-no tag, and the working tree carries uncommitted changes, so the files in this folder - not the
-commit - are the record of the build.
+Version 1.0, tagged v1.0 at commit 89b06c7. The source these documents describe is committed and
+tagged, so this folder backs the commit up with the raw files a marker can open. The APK that ships in
+the weekly folders was built from 9a3b2fc on 27 September and predates that source.
 
 Every screenshot named below was re-captured in editor play mode on 13 December 2026 from the
 current source, so the pictures show the current build. They are not captures of the 27 September
@@ -55,8 +55,8 @@ APK. The Week 16 before/after frames are the exception: they are a matched set a
 
 ## Key Changes
 
-There are no per-change commit hashes to show, because the repository has one commit. The
-changes are identified by file instead, and each one is a question a marker can ask.
+There are no per-change commit hashes to show, because the work is a single delivery commit, 89b06c7.
+The changes are identified by file instead, and each one is a question a marker can ask.
 
 | Change | File | What to explain |
 |---|---|---|

@@ -10,7 +10,7 @@
 | University | University of La Salette, Inc. |
 | Date | December 13, 2026 |
 | Version | 1.0, Android version code 1 |
-| Commit | 9a3b2fc on main; no release tag |
+| Commit | 89b06c7 on main, tagged v1.0; the APK was built from 9a3b2fc |
 | Build | Danrainer_Lebii_PT7.apk, 41,289,245 bytes, debug-signed, built 27 September 2026 |
 
 ---
@@ -25,9 +25,9 @@
 | Engine | Unity 6000.6.2f1, C#, URP 17.6.0, Input System 1.20.0 |
 | Platform | Android (primary), portrait, minSdk 26, arm64 |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Branch and commit | main, 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
-| Commit description | "Initial check-in", 23 September 2026 |
-| Tags | None. The release is not tagged. |
+| Branch and commit | main, 89b06c7, tagged v1.0 |
+| Commit description | "Add level ladder, scoreboard, art pass and the Week 13-18 submission bundle", 13 December 2026 |
+| Tags | v1.0, annotated, on 89b06c7 |
 | Version and build | 1.0, Android version code 1 |
 | Android package | Not set. The project defines a bundle identifier for Standalone only (com.DefaultCompany.2D-URP), so an Android build would take Unity's default name derived from the product name. |
 | Build file | Danrainer_Lebii_PT7.apk, 41,289,245 bytes, debug-signed, arm64, built 27 September 2026 |
@@ -74,7 +74,7 @@ last ten seconds.
 | Progression, win and loss, restart | Complete |
 | Pause and resume | Complete. There is no settings screen; volumes and accessibility options are not exposed. |
 | Player data | Integrated. Scores and unlocked levels are kept in PlayerPrefs: a top-five scoreboard and a best score per level. There are no accounts and no online play. |
-| Usability, testing and optimization work | Integrated. The nine-area test suite, the time-up fix and the HUD allocation cache are in the working tree. |
+| Usability, testing and optimization work | Integrated. The nine-area test suite, the time-up fix and the HUD allocation cache are in the committed source, 89b06c7. |
 | New features after freeze | None planned. Corrective changes only. |
 
 ## Release Findings
@@ -88,12 +88,13 @@ free of, and none of them could be fixed from this machine.
    Windows standalone is available), so the APK could not be rebuilt for this submission. The
    changes are in the source and were verified in editor play mode, but they are not in the file a
    marker would install.
-2. There is no release identity. The project has no Android package name, `companyName` is still
-   `DefaultCompany`, and the repository has one commit and no tag. A release candidate should
-   carry a name the device can see and a tag the grader can check out.
-3. The commit does not identify this build. The working tree carries the eleven scripts, the five
-   scenes and the project settings as uncommitted changes, and the submission folders are untracked,
-   so 9a3b2fc describes the project as it was on 23 September, not as it is now.
+2. There is no release identity on the device side. The project has no Android package name and
+   `companyName` is still `DefaultCompany`, so an Android build would show Unity's default name. A
+   release candidate should carry a name the device can see.
+3. The repository did not identify this build. That one is now closed: the eleven scripts, the five
+   scenes, the project settings and the six submission folders are committed as 89b06c7 on main, and
+   that commit is tagged v1.0, so a grader can check out the exact source these documents describe.
+   The 27 September APK predates that commit and was built from 9a3b2fc.
 
 What was done this week is therefore documentation and review, not code: the technical
 documentation, the user guide, the evidence index and this report. No gameplay change was made
@@ -126,8 +127,8 @@ code, it has never been run on a phone, and a timed demonstration has not been r
 |---|---|
 | Link | https://github.com/danrainer04/TyphoonReady |
 | Branch | main |
-| Commit | 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
-| Release tag | None |
+| Commit | 89b06c7 on main; the APK was built from 9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1 |
+| Release tag | v1.0, annotated, on 89b06c7 |
 | Version | 1.0 |
 
 To run the game from source: open the folder in Unity 6000.6.2f1, open

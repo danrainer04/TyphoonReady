@@ -14,7 +14,7 @@
 | Week | 13 |
 | Deliverables | SA5 and PT5 |
 | Build | `Danrainer_Lebii_PT5.apk`, 41,289,245 bytes, built 27 September 2026 |
-| Commit | `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` on main; no tag |
+| Commit | `89b06c7` on main, tagged `v1.0`; the APK was built from `9a3b2fc` |
 | Date | December 5, 2026; revised 13 December 2026 |
 
 ---
@@ -22,7 +22,8 @@
 ## Project and Work Completed
 
 Project identification: Typhoon Ready. Theme: disaster preparedness - a typhoon survival kit. Week 13.
-Repository: https://github.com/danrainer04/TyphoonReady, branch main, commit 9a3b2fc, no tag.
+Repository: https://github.com/danrainer04/TyphoonReady, branch main, commit 89b06c7 tagged v1.0;
+the APK was built from 9a3b2fc.
 
 Work completed: SA5, the theme, player and integration analysis, and PT5, the player profile and local
 record report.

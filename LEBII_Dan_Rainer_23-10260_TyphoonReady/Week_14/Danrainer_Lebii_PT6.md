@@ -23,7 +23,7 @@
 | Engine | Unity 6000.6.2f1, URP 17.6.0, C# |
 | Target | Android 8.0+ (minSdk 26), ARM64, portrait |
 | Repository | https://github.com/danrainer04/TyphoonReady |
-| Commit | `9a3b2fc6d15e6d4b6cbf651ecf5e0b5b836521d1` |
+| Commit | `89b06c7` on main, tagged `v1.0`; the APK was built from `9a3b2fc` |
 | Date | December 5, 2026; revised 13 December 2026 |
 
 ---
