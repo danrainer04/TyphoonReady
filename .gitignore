@@ -80,6 +80,7 @@ mono_crash.*
 
 # Builds
 *.apk
+!/TyphoonReady_v1.0.apk
 *.aab
 *.unitypackage
 *.unitypackage.meta

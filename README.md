@@ -9,7 +9,7 @@
 | Engine | Unity 6000.6.2f1, C#, URP 17.6.0, Input System 1.20.0 |
 | Repository | https://github.com/danrainer04/TyphoonReady |
 | Version | 1.0 (`bundleVersion` 1.0, `AndroidBundleVersionCode` 1) |
-| Release | v1.0 tag on commit 89b06c7; the APK was built from 9a3b2fc |
+| Release | v1.0 tag on commit 89b06c7; `TyphoonReady_v1.0.apk` sits at the top of this repository and on the v1.0 release, built 14 December 2026 (63,207,274 bytes, SHA-256 `82D9FE89…50B`) |
 | Last updated | December 13, 2026 |
 
 ## The game
@@ -30,14 +30,15 @@ The flow is `MainMenu` -> `Instructions` or `Gameplay`, and the result screen of
 
 ## Installation
 
-**Android:** copy `TyphoonReady.apk` from the project root to the phone, allow
-installing from this source when asked, and open the file. Uninstall any older
+**Android:** download `TyphoonReady_v1.0.apk` from the top of this repository (it is also attached
+to the [v1.0 release](https://github.com/danrainer04/TyphoonReady/releases/tag/v1.0)), copy it to
+the phone, allow installing from this source when asked, and open the file. Uninstall any older
 version first. The build is debug-signed, needs a 64-bit ARM device, and targets
 Android 8.0 (minSdk 26) or newer.
 
 **From source:** clone the repository and open the folder in Unity 6000.6.2f1,
 open `Assets/Scenes/MainMenu.unity`, and press Play. Build Settings already lists
-MainMenu, Gameplay and Instructions in that order.
+MainMenu, LevelSelect, Instructions and Gameplay in that order, with `SampleScene` disabled.
 
 ## Controls
 
@@ -73,7 +74,7 @@ run is paused. Sending the app to the background pauses the run automatically.
 | `Assets/Scripts/AspectFitBoard.cs` | Scales the 1080x1920 board to fit any screen |
 | `Assets/Scripts/ButtonClickSfx.cs` | Click sound for every button on a canvas |
 | `Assets/Scripts/MainMenu.cs`, `InstructionsMenu.cs` | Scene navigation |
-| `Assets/Scenes/` | `MainMenu`, `Gameplay`, `Instructions` |
+| `Assets/Scenes/` | `MainMenu`, `LevelSelect`, `Instructions`, `Gameplay` |
 | `Assets/Audio/Generated/` | Six generated one-shot effects (flip, collect, wrong, win, lose, click) |
 | `Assets/Sprites/Items/` | Eight item card images |
 | `Assets/Sprites/Backgrounds/` | Menu and game backgrounds |
