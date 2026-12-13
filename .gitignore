@@ -122,7 +122,7 @@ InitTestScene*.unity*
 /.Aura/
 
 # Unity crash-recovery output
-/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery*
 
 # Scratch captures and build inputs from the evidence, PDF and demo pipelines
 /Tools/demo_build/
