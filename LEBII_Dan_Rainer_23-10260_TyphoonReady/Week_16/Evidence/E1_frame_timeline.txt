@@ -1,0 +1,79 @@
+Frame timeline for the Gameplay board, Unity 6000.6.2f1, editor play mode, 1920x1080 game view.
+Columns: seconds since the measurement started | frame time | bytes allocated since the run started.
+One row every 30 frames. The clock keeps running through the whole measurement and the
+board is never touched, so both halves show the same screen doing the same thing.
+Each half is one 900-frame run out of three; the three runs and their percentiles are in
+raw_profile_csv/. The game view is not vsynced in the editor, so frames arrive as fast as
+the machine can produce them (about 800 a second) instead of at a phone's 60.
+
+BEFORE THE FIX (baseline_run1.csv)
+
+0.00s | 1.4ms | 0.0 KB
+0.04s | 1.2ms | 124.0 KB
+0.08s | 1.3ms | 240.0 KB
+0.12s | 1.3ms | 368.0 KB
+0.15s | 1.3ms | 492.0 KB
+0.19s | 1.1ms | 612.0 KB
+0.23s | 1.2ms | 744.0 KB
+0.27s | 1.2ms | 876.0 KB
+0.31s | 1.3ms | 1036.0 KB
+0.34s | 1.5ms | 1200.0 KB
+0.38s | 1.2ms | 1360.0 KB
+0.42s | 1.1ms | 1520.0 KB
+0.45s | 1.2ms | 1672.0 KB
+0.49s | 1.4ms | 1832.0 KB
+0.52s | 1.1ms | 2016.0 KB
+0.56s | 1.2ms | 2256.0 KB
+0.60s | 1.3ms | 2560.0 KB
+0.63s | 1.1ms | 2864.0 KB
+0.68s | 1.2ms | -204.0 KB   <- heap collected here
+0.91s | 1.6ms | -192.0 KB
+1.02s | 1.2ms | -12.0 KB
+1.09s | 1.1ms | 148.0 KB
+
+Full run: 900 frames over 1.13 s, mean 1.251 ms, p95 1.518 ms, worst 7.053 ms.
+
+AFTER THE FIX (final_run1.csv)
+
+0.00s | 1.3ms | 0.0 KB
+0.04s | 1.2ms | 0.0 KB
+0.07s | 1.1ms | 36.0 KB
+0.11s | 1.1ms | 104.0 KB
+0.15s | 1.3ms | 180.0 KB
+0.18s | 1.2ms | 260.0 KB
+0.22s | 1.2ms | 336.0 KB
+0.26s | 1.2ms | 408.0 KB
+0.29s | 1.2ms | 488.0 KB
+0.33s | 1.2ms | 596.0 KB
+0.37s | 1.2ms | 708.0 KB
+0.40s | 1.3ms | 820.0 KB
+0.44s | 1.1ms | 936.0 KB
+0.48s | 1.3ms | 1040.0 KB
+0.51s | 1.7ms | 1152.0 KB
+0.55s | 1.2ms | 1264.0 KB
+0.59s | 1.1ms | 1380.0 KB
+0.62s | 1.3ms | 1492.0 KB
+0.66s | 1.2ms | 1608.0 KB
+0.70s | 1.1ms | 1732.0 KB
+0.73s | 1.2ms | 1884.0 KB
+0.77s | 1.1ms | 2036.0 KB
+0.81s | 1.1ms | 2188.0 KB
+0.84s | 1.2ms | 2340.0 KB
+0.88s | 1.5ms | 2496.0 KB
+0.92s | 1.4ms | 2724.0 KB
+0.95s | 1.2ms | 3008.0 KB
+0.99s | 1.1ms | 3304.0 KB
+1.03s | 1.1ms | 3600.0 KB
+1.08s | 1.2ms | 560.0 KB   <- heap collected here
+
+Full run: 900 frames over 1.11 s, mean 1.237 ms, p95 1.465 ms, worst 7.551 ms.
+
+What the timeline says
+
+The board costs about 1.2 ms a frame and the heap fills at roughly 4.7 KB per frame in
+both halves. That 4.7 KB is not the game's HUD: it is the editor's own per-frame work
+(game view, inspector, profiling hooks), and it dwarfs everything the board's scripts do.
+The HUD's share was 54 to 70 bytes per frame, which is why the whole-frame numbers barely
+move and why the fix had to be measured on its own (see E1_hud_refresh_bench.txt).
+The two halves also collect the heap at different moments (0.68 s and 1.03 s), which is
+run-to-run noise in the editor, not an effect of the change.

@@ -1,0 +1,16 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Board start tests
+  PASS  eight cards were dealt
+  PASS  the card buttons and the cards agree
+  PASS  every card starts face down
+  PASS  the score starts at zero
+  PASS  the supply count starts at zero of six
+  PASS  a run is given forty five seconds
+  PASS  and the clock is running from there
+  PASS  no end screen is up at the start
+  PASS  the pause overlay is hidden
+  PASS  the pause button reads PAUSE
+  PASS  and it is counting down
+
+ALL TESTS PASSED

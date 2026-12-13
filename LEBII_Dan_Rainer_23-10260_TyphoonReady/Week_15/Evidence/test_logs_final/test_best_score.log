@@ -1,0 +1,8 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Best score tests
+  PASS  the saved best is at least this run
+  PASS  the banner shows the same best
+  PASS  the clock stops once the run is over
+
+ALL TESTS PASSED

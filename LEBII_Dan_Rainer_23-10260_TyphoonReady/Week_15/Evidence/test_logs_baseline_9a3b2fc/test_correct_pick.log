@@ -1,0 +1,14 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Correct pick tests
+  PASS  there is a supply card on the board
+  PASS  the supply count goes up by one
+  PASS  the score goes up by ten
+  PASS  the chosen card is face up
+  PASS  the banner is showing
+  PASS  and it names the item
+  PASS  the banner is green for a supply
+  PASS  no other card turned over
+  PASS  the board is still live
+
+ALL TESTS PASSED

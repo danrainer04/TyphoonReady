@@ -10,6 +10,7 @@ public class InstructionsMenu : MonoBehaviour
 
     public void PlayGame()
     {
-        SceneManager.LoadScene("Gameplay");
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("LevelSelect");
     }
 }

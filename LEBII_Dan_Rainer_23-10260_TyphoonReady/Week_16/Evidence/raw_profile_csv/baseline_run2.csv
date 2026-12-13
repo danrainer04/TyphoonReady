@@ -1,0 +1,4 @@
+# label=baseline frames=900 seconds=1.28 mean_frame_ms=1.417 p50=1.300 p95=1.812 worst=18.653 gc_alloc_kb=3432.0
+second,frames,fps,mean_frame_ms,p95_frame_ms,worst_frame_ms,gc_alloc_kb,mono_mem_mb
+1,686,686.0,1.457,1.859,18.653,2952.0,67.2
+2,214,214.0,1.289,1.643,6.785,480.0,67.2

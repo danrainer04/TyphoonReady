@@ -9,6 +9,9 @@ public class ItemShuffler : MonoBehaviour
     public float delayBetweenCards = 0.08f;
     public float spinAmount = 20f;
 
+    /// <summary>True once the last card has landed. Read by CardPreview.</summary>
+    public bool HasFinishedShuffling { get; private set; }
+
     private Vector2[] shuffledPositions;
 
     void Start()
@@ -18,6 +21,8 @@ public class ItemShuffler : MonoBehaviour
 
     IEnumerator ThrowCards()
     {
+        HasFinishedShuffling = false;
+
         shuffledPositions = new Vector2[items.Length];
 
         // Save the original positions
@@ -62,6 +67,11 @@ public class ItemShuffler : MonoBehaviour
 
             yield return new WaitForSeconds(delayBetweenCards);
         }
+
+        // Wait for the final card to actually land before reporting done
+        yield return new WaitForSeconds(throwTime);
+
+        HasFinishedShuffling = true;
     }
 
     IEnumerator ThrowOneCard(

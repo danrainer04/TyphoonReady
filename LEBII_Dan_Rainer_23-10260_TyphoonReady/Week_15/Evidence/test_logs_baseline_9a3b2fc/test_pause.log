@@ -1,0 +1,13 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Pause tests
+  PASS  pausing stops time
+  PASS  the pause overlay comes up
+  PASS  and the button now reads CONTINUE
+  PASS  the clock does not tick while paused
+  PASS  resuming restores time
+  PASS  the overlay goes away
+  PASS  and the button reads PAUSE again
+  PASS  the clock runs again
+
+ALL TESTS PASSED

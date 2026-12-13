@@ -1,0 +1,48 @@
+HOW TO RE-CHECK WHAT WEEK 13 REPORTS
+====================================
+
+1. The check results in PT5 (R1 to R9)
+--------------------------------------
+The nine-area test suite that produced them was written for the Week 15 run and removed from the
+project afterwards. The logs are the record, and they are the files PT5 cites:
+
+  Week_15/Evidence/test_logs_final/test_best_score.log   R1, R2, R3
+  Week_15/Evidence/test_logs_final/test_win.log          R4, R5
+  Week_15/Evidence/test_logs_final/test_time_up.log      R6
+  Week_15/Evidence/test_logs_final/test_restart.log      R7, R8, R9
+  Week_15/Evidence/test_logs_final/summary.tsv           62 checks in 9 areas, 0 failures
+
+2. Reproducing the record checks by hand
+----------------------------------------
+In the Unity editor with this project open:
+
+  a. Open Assets/Scenes/Gameplay.unity and enter play mode.
+  b. Finish a run above the stored best, either by packing all six supplies or by letting the clock
+     run out. Read the BEST value in the end-screen banner.
+  c. Leave play mode. Enter it again and finish a run with a lower score. The banner should still
+     show the higher value, because GameManager.SaveBest writes only when the run is higher.
+  d. On Windows the stored value is the registry value TR_BestScore under
+     HKCU\Software\DefaultCompany\TyphoonReady, because the project still carries the default company
+     name. That is also SEC-03 in PT5.
+
+3. The secrets check in PT5
+---------------------------
+Run from the project root in PowerShell:
+
+  Get-ChildItem Assets -Recurse -Include *.cs,*.asset,*.json,*.txt |
+    Select-String -CaseSensitive:$false -Pattern `
+      'api[_-]?key|apikey|secret|bearer |BEGIN (RSA |EC )?PRIVATE KEY|ghp_|sk-[A-Za-z0-9]{16}'
+  Result: 0 matches.
+
+  dir /s /b Assets ProjectSettings | findstr /i ".keystore .jks .pem .key .env"
+  Result: 0 files. The only name match is Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs,
+  which is a TextMesh Pro example script and not a certificate.
+
+There is no custom AndroidManifest.xml in the project, so the build requests no permission, and
+Assets/Scripts contains no networking API.
+
+4. The screenshots in this folder
+---------------------------------
+Open the scene, switch the relevant objects on, set the HUD to a realistic end-of-run state and
+render the canvas at 1080x1920. That is the method used for the Week 14 evidence as well. E1, E3 and
+E4 are those renders; E2 is drawn from the source.

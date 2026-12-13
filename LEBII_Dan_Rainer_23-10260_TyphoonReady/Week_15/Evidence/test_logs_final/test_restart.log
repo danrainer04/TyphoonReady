@@ -1,0 +1,12 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Restart tests
+  PASS  restart reloads the gameplay scene
+  PASS  a fresh game manager is in the scene
+  PASS  a fresh board of eight was dealt
+  PASS  the score is back to zero
+  PASS  the supplies are back to zero
+  PASS  the clock was reset for the new run
+  PASS  and the board is live again
+
+ALL TESTS PASSED

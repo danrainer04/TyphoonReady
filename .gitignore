@@ -112,3 +112,29 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# --- Typhoon Ready: local-only content that is not part of the game source ---
+
+# The instructor's reference submission set, not this project's work
+/reference/
+
+# Aura editor state and plans
+/.Aura/
+
+# Unity crash-recovery output
+/[Aa]ssets/_Recovery/
+
+# Scratch captures and build inputs from the evidence, PDF and demo pipelines
+/Tools/demo_build/
+/Tools/shots/
+/Tools/shots2/
+/Tools/pdfprobe/
+/Tools/pdftxt/
+/Tools/pdftxt13/
+/Tools/pdftxt_ref13/
+/Tools/*.png
+/Tools/*.txt
+
+# The Week 15 test logs are evidence cited in the reports, so they are kept
+!/LEBII_Dan_Rainer_23-10260_TyphoonReady/Week_15/Evidence/**/*.log
+

@@ -1,0 +1,8 @@
+HUD sanity check after the refresh cache, label=final
+Checks that a refresh which skips work still leaves the right numbers on screen.
+
+PASS  the clock still ticks: TIME: 31 -> TIME: 29
+PASS  a pick still moves the supply count: SUPPLIES: 1/6
+PASS  and the score: SCORE: 10
+
+ALL CHECKS PASSED

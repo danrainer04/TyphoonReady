@@ -1,0 +1,9 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Rapid input tests
+  PASS  the burst went out
+  PASS  exactly one card resolved out of the burst
+  PASS  and it raised no errors
+  PASS  the run kept going
+
+ALL TESTS PASSED

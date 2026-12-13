@@ -1,0 +1,32 @@
+Typhoon Ready - editor crash buffer
+===================================
+
+Session     : 2026-12-05
+Engine      : Unity 6000.6.2f1
+Scene       : Gameplay, play mode, 1920x1080 game view
+Producer    : the test harness, which subscribes to Application.logMessageReceived
+              for the whole session and counts every entry at Error, Exception or
+              Assert level
+
+
+COUNT
+-----
+
+  Error      : 0
+  Exception  : 0
+  Assert     : 0
+
+
+WHAT THIS COVERS
+----------------
+
+The whole run of the suite: the deal, a correct pick, pause, the 160-call input
+burst, the win, the best score, the restart, the wrong pick and the time up.
+Nothing reached the log at a severity that would abort a run, and the game view
+never dropped out of play mode.
+
+
+RAW
+---
+
+  (no entries captured)

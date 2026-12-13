@@ -1,0 +1,71 @@
+[0.64s] == Typhoon Ready test suite ==
+[0.64s] unity=6000.6.2f1 scene=Gameplay
+[5.80s] PASS test_board_start: eight cards were dealt
+[5.80s] PASS test_board_start: the card buttons and the cards agree
+[5.80s] PASS test_board_start: every card starts face down
+[5.80s] PASS test_board_start: the score starts at zero
+[5.80s] PASS test_board_start: the supply count starts at zero of six
+[5.81s] PASS test_board_start: a run is given forty five seconds
+[5.81s] PASS test_board_start: and the clock is running from there
+[5.81s] PASS test_board_start: no end screen is up at the start
+[5.81s] PASS test_board_start: the pause overlay is hidden
+[5.81s] PASS test_board_start: the pause button reads PAUSE
+[7.00s] PASS test_board_start: and it is counting down
+[7.00s] board start: SCORE: 0 SUPPLIES: 0/6 TIME: 39
+[7.01s] PASS test_correct_pick: there is a supply card on the board
+[7.51s] PASS test_correct_pick: the supply count goes up by one
+[7.51s] PASS test_correct_pick: the score goes up by ten
+[7.51s] PASS test_correct_pick: the chosen card is face up
+[7.51s] PASS test_correct_pick: the banner is showing
+[7.51s] PASS test_correct_pick: and it names the item
+[7.51s] PASS test_correct_pick: the banner is green for a supply
+[7.51s] PASS test_correct_pick: no other card turned over
+[7.51s] PASS test_correct_pick: the board is still live
+[7.51s] correct pick: SCORE: 10 SUPPLIES: 1/6
+[7.51s] PASS test_pause: pausing stops time
+[7.51s] PASS test_pause: the pause overlay comes up
+[7.51s] PASS test_pause: and the button now reads CONTINUE
+[8.52s] PASS test_pause: the clock does not tick while paused
+[8.52s] PASS test_pause: resuming restores time
+[8.52s] PASS test_pause: the overlay goes away
+[8.52s] PASS test_pause: and the button reads PAUSE again
+[9.72s] PASS test_pause: the clock runs again
+[9.72s] pause: timeScale=1 timer TIME: 39 -> TIME: 38
+[9.72s] rapid input: 120 pick calls in one frame
+[9.72s] PASS test_rapid_input: the burst went out
+[11.22s] PASS test_rapid_input: exactly one card resolved out of the burst
+[11.22s] PASS test_rapid_input: and it raised no errors
+[11.22s] PASS test_rapid_input: the run kept going
+[15.13s] PASS test_win: six supplies end the run with a win
+[15.13s] PASS test_win: the time up screen is not up
+[15.13s] PASS test_win: the board reads six of six
+[15.13s] PASS test_win: the score is sixty plus the time bonus
+[15.13s] PASS test_win: the banner spells out the bonus
+[15.13s] PASS test_win: every card button is locked
+[15.13s] win: SCORE: 124 timeLeft=32.36745 expected=124
+[15.13s] PASS test_best_score: the saved best is at least this run
+[15.13s] PASS test_best_score: the banner shows the same best
+[16.13s] PASS test_best_score: the clock stops once the run is over
+[16.22s] PASS test_restart: restart reloads the gameplay scene
+[20.72s] PASS test_restart: a fresh game manager is in the scene
+[20.72s] PASS test_restart: a fresh board of eight was dealt
+[20.72s] PASS test_restart: the score is back to zero
+[20.72s] PASS test_restart: the supplies are back to zero
+[20.72s] PASS test_restart: the clock was reset for the new run
+[20.72s] PASS test_restart: and the board is live again
+[20.72s] PASS test_wrong_pick: there is a wrong item on the board
+[23.02s] PASS test_wrong_pick: the TRY AGAIN headline comes up
+[23.02s] PASS test_wrong_pick: the restart and menu buttons appear
+[23.02s] PASS test_wrong_pick: the board is locked
+[23.02s] PASS test_wrong_pick: the banner is red
+[23.02s] PASS test_wrong_pick: and it carries the best score
+[23.02s] PASS test_wrong_pick: the supply count did not move
+[24.02s] PASS test_wrong_pick: the clock stopped with the run
+[24.02s] wrong pick: TV - the power is already out / BEST: 134
+[29.09s] PASS test_time_up: the scene reloaded for the time up test
+[29.59s] PASS test_time_up: running out of time brings up the time up screen
+[29.59s] PASS test_time_up: and not the win screen
+[29.59s] PASS test_time_up: the banner reports what was packed
+[29.59s] PASS test_time_up: the board is locked
+[29.59s] PASS test_time_up: the clock reads zero
+[29.59s] suite done, errors=0

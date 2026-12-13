@@ -1,0 +1,11 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Time up tests
+  PASS  the scene reloaded for the time up test
+  PASS  running out of time brings up the time up screen
+  PASS  and not the win screen
+  PASS  the banner reports what was packed
+  PASS  the board is locked
+  PASS  the clock reads zero
+
+ALL TESTS PASSED

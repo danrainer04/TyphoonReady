@@ -1,0 +1,11 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Win tests
+  PASS  six supplies end the run with a win
+  PASS  the time up screen is not up
+  PASS  the board reads six of six
+  PASS  the score is sixty plus the time bonus
+  PASS  the banner spells out the bonus
+  PASS  every card button is locked
+
+ALL TESTS PASSED

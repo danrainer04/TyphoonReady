@@ -1,0 +1,13 @@
+Unity 6000.6.2f1 - TyphoonReady, play mode, 1920x1080 game view
+
+Wrong pick tests
+  PASS  there is a wrong item on the board
+  PASS  the TRY AGAIN headline comes up
+  PASS  the restart and menu buttons appear
+  PASS  the board is locked
+  PASS  the banner is red
+  PASS  and it carries the best score
+  PASS  the supply count did not move
+  PASS  the clock stopped with the run
+
+ALL TESTS PASSED
