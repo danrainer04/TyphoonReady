@@ -17,9 +17,10 @@
 > **Build note.** The documents and screenshots in this folder were refreshed on 13
 > December 2026 against the current source. The three-level ladder, the level select
 > screen, the scoreboard and the supply-request combo were all added after the
-> 27 September APK, so the installed app does not show them. **Every screenshot in
-> this package is an editor play-mode capture of the current source, not a capture of
-> the APK.** To see what the pictures show, run the project from source.
+> 27 September APK in this folder, so the app installed from it does not show them. A
+> build of the current source, `TyphoonReady_v1.0.apk`, is attached to the v1.0 release
+> on GitHub. **Every screenshot in this package is an editor play-mode capture of the
+> current source, not a capture of either APK.**
 
 ## What You Need
 
@@ -168,7 +169,7 @@ board's own PAUSE button reads CONTINUE as well. Backgrounding the app also paus
 |---|---|
 | The phone will not install the file | Allow installing from this source for the app you opened the file with, then try again |
 | An older copy opens instead | Uninstall Typhoon Ready, then install this file |
-| Nothing in the installed app matches these screenshots | The APK is the 27 September build and predates the levels and the scoreboard. Run the project from source |
+| Nothing in the installed app matches these screenshots | The APK in this folder is the 27 September build and predates the levels and the scoreboard. Install `TyphoonReady_v1.0.apk` from the v1.0 release, or run the project from source |
 | The screen has black bars top and bottom | The board is designed for 1080x1920 and is letterboxed on other shapes. It is not a fault |
 | The rain on the title screen is silent | By design. The video has no audio track |
 | Taps do nothing during a flip | The board locks while a card is resolving. Wait for the feedback line, then tap again |

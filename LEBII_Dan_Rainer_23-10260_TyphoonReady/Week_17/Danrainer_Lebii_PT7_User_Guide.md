@@ -16,9 +16,10 @@
 
 > **Build note, 13 December 2026.** This guide and its screenshots now describe the
 > current source. Three levels, a level select screen, a local scoreboard and the
-> supply-request combo all landed after the 27 September APK, so the installed app
-> shows the single 45-second round instead. **The screenshots are editor play-mode
-> captures of the current source.** Run the project from source to see them live.
+> supply-request combo all landed after the 27 September APK in this folder, so the app
+> installed from it shows the single 45-second round instead. A build of the current
+> source, `TyphoonReady_v1.0.apk`, is attached to the v1.0 release on GitHub.
+> **The screenshots are editor play-mode captures of the current source.**
 
 ## What You Need
 
@@ -36,10 +37,12 @@ because the APK is debug-signed and a changed signature cannot overwrite an inst
 From source: open the project folder in Unity 6000.6.2f1, open `Assets/Scenes/MainMenu.unity`
 and press Play.
 
-One warning worth reading before you install: the APK in this folder was built on 27 September
-2026 and is older than the code it ships with. It predates the three-level ladder, the level
-select, the scoreboard and the Week 15 time-up fix, so the installed app behaves as it did in
-September. To see the current behaviour, run the project from source.
+One warning worth reading before you install. The APK in this folder was built on 27 September
+2026 and is older than the code it ships with: it predates the three-level ladder, the level
+select, the scoreboard and the Week 15 time-up fix, so the app installed from this folder behaves
+as it did in September. A build of the current source is attached to the v1.0 release on GitHub
+(`TyphoonReady_v1.0.apk`, 14 December 2026), and running the project from source shows the current
+behaviour too.
 
 ## Your Goal
 

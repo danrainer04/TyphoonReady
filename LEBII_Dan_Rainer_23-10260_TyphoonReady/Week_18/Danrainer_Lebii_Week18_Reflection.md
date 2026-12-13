@@ -64,12 +64,14 @@ those three months was never written and cannot be recovered.
 
 ## What limitation is most important to acknowledge?
 
-The build is older than the code, and nothing has run on a phone. The APK in this package is the
+The build was older than the code, and nothing has run on a phone. The APK in this package is the
 27 September build; the Week 15 time-up fix and the Week 16 HUD change are in the source and were
-verified in editor play mode, but they are not in the file a marker will install, because Android
-build support is not installed on my machine. Every measurement in this package is an editor
-measurement. Touch latency, heat and real frame time on a phone are unknown, and I should not
-pretend the editor numbers answer them.
+verified in editor play mode, and they are now in an installable file as well - `TyphoonReady_v1.0.apk`,
+built on 14 December 2026 and attached to the v1.0 release - but the copy in this folder was not
+rebuilt. What I had wrong for weeks was the reason: I said Android build support was not installed
+on my machine. It was. I never checked, and I put that sentence in fifteen documents. Every
+measurement in this package is still an editor measurement: touch latency, heat and real frame time
+on a phone are unknown, and I should not pretend the editor numbers answer them.
 
 ## What did I learn about my own development process across Weeks 14 to 18?
 
@@ -96,9 +98,10 @@ the v1.0 tag, but it was closed at the deadline rather than built up week by wee
 
 ## Next Action
 
-Install the 27 September build on a phone and record one timed run of the demonstration sequence.
-The repository half of this action is done: the project is committed as 89b06c7 and tagged v1.0, so
-there is a tag to check out. The tag names the source, not the 27 September APK.
+Install `TyphoonReady_v1.0.apk` on a phone and record one timed run of the demonstration sequence.
+The repository and build half of this action is done: the project is committed as 89b06c7 and tagged
+v1.0, and a build of it is attached to the v1.0 release. What is left is the phone itself - the
+build has never been installed, so every performance claim in this package still rests on the editor.
 
 ## Disclosure and Declaration
 

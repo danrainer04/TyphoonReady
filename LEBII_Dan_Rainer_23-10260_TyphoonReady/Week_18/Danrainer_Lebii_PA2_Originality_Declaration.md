@@ -46,8 +46,10 @@ I, Dan Rainer P. Lebii, declare that:
    the document says so: there has been no physical phone test and no participant playtesting.
 
 5. The APK in this folder is dated 27 September 2026 and predates the Week 15 and Week 16 source
-   changes. Android build support is not installed on my machine, so I could not rebuild it. I have
-   not described it as a newer build anywhere in this package.
+   changes, and the package says so wherever it refers to that file. Android build support turned
+   out to be installed on my machine, so a build of the current source was made on 14 December 2026
+   (`TyphoonReady_v1.0.apk`, attached to the v1.0 release on GitHub); the copy in this folder is
+   still the September file.
 
 6. I understand the code and the decisions in this submission and can explain them in the
    individual defense without assistance.

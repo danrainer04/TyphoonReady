@@ -34,10 +34,12 @@
 | Build | Danrainer_Lebii_PT5.apk, 41,289,245 bytes, debug-signed, minSdk 26, ARM64, version 1.0, version code 1 |
 | SHA-256 | c305f50df9962851050ab3724cd7f8f8d4dc01b895af75f074583fd306fef562 |
 
-The APK was built on 27 September 2026 at 21:45, before the Week 15 end-screen fix and the Week 16
-HUD change, and it cannot be re-exported because Android build support is not installed on the
-development machine. Every APK in this submission is that one file. The source in commit 89b06c7 is
-newer than the build, and this report says which is which.
+The APK in this folder was built on 27 September 2026 at 21:45, before the Week 15 end-screen fix,
+the Week 16 HUD change and the level ladder, so it is not the current source. A build of the current
+source was made on 14 December 2026 from commit 89b06c7 and is attached to the v1.0 release on
+GitHub: `TyphoonReady_v1.0.apk`, 63,207,274 bytes, SHA-256
+`82D9FE8933F84E7FB74827607ED6FBDDF4ECC5F28410DFD90DCC7BAFD045150B`. The six APKs in the week
+folders are all the September file.
 
 ## Project Origin
 
@@ -162,7 +164,7 @@ same read-back path, but that is an argument from the code, not a measurement. B
 |---|---|---|---|
 | SEC-01 | The board, the per-level bests and the unlock state sit in PlayerPrefs with no validation. Anyone with access to the app's data, or a rooted device, can edit them. | Low | Accepted: a personal record with no value to anyone else |
 | SEC-02 | The scoreboard has an in-game RESET, but it deliberately keeps the unlock state, so the levels a player has already reached can only be cleared by wiping the app's data. | Low | Partly closed: scores and bests reset, unlocks do not |
-| SEC-03 | The Android identifier is not set. `companyName` is still `DefaultCompany` and `applicationIdentifier` is defined for Standalone only, so the package name is the default one. The APK is debug-signed. | Medium | Open. Android build support is not installed, so it cannot be rebuilt this week |
+| SEC-03 | The Android identifier is not set. `companyName` is still `DefaultCompany` and `applicationIdentifier` is defined for Standalone only, so the package name is the default one. The APK is debug-signed. | Medium | Open. Unchanged in the 14 December build, which installs as `com.DefaultCompany.TyphoonReady` |
 | SEC-04 | One board and one set of unlocks per device, not per player. Two people sharing a phone share the record, and no entry can be attributed. | Low | Accepted for a single-player game |
 
 The accepted limits of a local-only game are the ones this report names: nothing here is protected,

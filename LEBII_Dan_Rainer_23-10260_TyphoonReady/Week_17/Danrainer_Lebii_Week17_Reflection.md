@@ -1,10 +1,11 @@
 # Week 17 Reflection
 
-> **Revised 13 December 2026.** The release findings in this reflection are unchanged and still
-> true: the APK on disk is the September build. What changed afterwards is that the game gained a
-> three-level ladder, a level select, a scoreboard and a request combo and was not rebuilt again,
-> so the gap between the file and the code has widened rather than closed. Every screenshot in the
-> package was re-captured from the current source on that date.
+> **Revised 13 December 2026, and again on 14 December.** The release finding about the build was
+> wrong, and it was wrong because I never checked it: Android build support is installed for this
+> editor version. The week folders still carry the September build, but a build of the current
+> source - with the three-level ladder, the level select, the scoreboard and the request combo -
+> exists as `TyphoonReady_v1.0.apk`, attached to the v1.0 release on GitHub. What remains true is
+> that it has never been installed on a phone.
 
 | | |
 |---|---|
@@ -39,22 +40,25 @@ The repository had one commit, from 23 September, and no tag. Everything from We
 scripts, the scenes, the project settings, all six submission folders - was sitting in the working
 tree uncommitted, so the commit id I had been quoting all semester described a project that no
 longer existed. That one I did fix: the whole project is now committed as 89b06c7 on main and
-tagged v1.0, so a marker can check out the code these documents describe. The 27 September APK
-still predates it. The package name is a separate matter and is still missing.
+tagged v1.0, so a marker can check out the code these documents describe. A build of that source,
+`TyphoonReady_v1.0.apk` of 14 December 2026, is attached to the v1.0 release. The package name is a
+separate matter and is still missing.
 
 Those two findings are worth more to me than a feature would have been, because neither would
 have surfaced while I was still calling the game a prototype.
 
 ## Which Issue Was Hardest to Resolve Before Feature Freeze?
 
-The hardest one was not resolved. The APK is dated 27 September 2026. It predates the Week 15
-time-up fix and the Week 16 HUD change, so the file a marker would install is not the game the
-documents describe.
+The hardest one is resolved, and what it exposed is worse than the problem itself. The APK is dated
+27 September 2026 and predates the Week 15 time-up fix and the Week 16 HUD change, so the file a
+marker would install is not the game these documents describe.
 
-When I went to rebuild it I found the real reason it had never been rebuilt: Android build
-support is not installed for this editor version on this machine. Only Windows standalone is
-there. That is a five-minute install that should have happened in Week 14, and I did not notice
-because the APK from September always opened and always worked.
+For weeks I explained that gap by saying Android build support was not installed for this editor
+version. It is installed. One query against Unity's build API on 14 December returned true, and the
+module, the SDK, the NDK and the OpenJDK were all there. The build took seven and a half minutes and
+produced an installable file. So the reason the APK was stale was never the machine: I never asked
+it to build, and then repeated an assumption across fifteen documents instead of checking it once.
+That is the mistake worth carrying forward, not the module I thought was missing.
 
 I could have written this week as if the build were current. The honest version is shorter and
 worse: the source is correct, the build is old, and the machine cannot fix it today.
@@ -76,7 +80,9 @@ claim the installed build behaves the same way, because it does not.
 
 ## Which Known Limitation Will I Disclose During the Defence?
 
-The stale build, first, in plain words: the APK is older than the code, and here is why.
+The build, first, in plain words: the APK in the week folders is older than the code, a build of
+the current source now exists and has never been installed on a phone, and for weeks I said the
+machine could not build when it could.
 
 Then the two that follow from it. There has never been a device test, so touch latency, heat and
 real frame time on a phone are unknown; every number in my documents is from a desktop editor.
@@ -92,17 +98,17 @@ folders are organised by week, and the places where I did not measure something 
 as not measured. The optimisation work in Week 16 was honest about itself - the allocation result
 is real and the frame-time difference is not claimed as an improvement.
 
-Incomplete or weak: the release itself. No tag, no package name, no rebuilt APK, no device run,
-no recorded demonstration, and no credits screen, which means I cannot currently say where the
-font and the art came from. Five of those are listed in the technical documentation as known
-limitations rather than fixed.
+Incomplete or weak: the release itself. No package name, no device run, no recorded demonstration,
+and no credits screen, which means I cannot currently say where the font and the art came from. Two
+items that were on this list when the week was written - the missing tag and the missing APK - were
+closed on 13 and 14 December; the rest are still listed as known limitations rather than fixed.
 
 ## Next Action
 
-Install Android build support for Unity 6000.6.2f1, set the package name and company name, rebuild
-the APK, and install it on a phone. Then run one timed demonstration against that same build and
-record it. Nothing else on the list matters until the file a marker installs is the file this
-documentation describes.
+Install `TyphoonReady_v1.0.apk` on a phone and run one timed demonstration against that build,
+then record it. Setting the package name and the company name, and rebuilding, come before that
+phone run so the file that gets installed is the one with a release identity on it. Nothing else on
+the list matters until the file a marker installs is the file this documentation describes.
 
 ## Disclosure and Declaration
 

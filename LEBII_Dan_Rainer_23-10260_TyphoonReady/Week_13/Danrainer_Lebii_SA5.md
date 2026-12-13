@@ -38,8 +38,9 @@
 Typhoon Ready is an individual project built for this module. The APK was built from commit 9a3b2fc,
 dated 23 September 2026. The source as it stands, including the Week 15 fix, the Week 16
 optimisation and the level ladder, is committed as 89b06c7 and tagged v1.0. The APK itself is from
-27 September and predates the Week 15 and Week 16 changes, because Android build support is not
-installed on the development machine.
+27 September and predates the Week 15 and Week 16 changes. A build of the current source exists:
+`TyphoonReady_v1.0.apk`, built on 14 December 2026 from 89b06c7, attached to the v1.0 release on
+GitHub.
 
 The game takes a theme that the module's other options do not: disaster preparedness in the
 Philippines, where a typhoon season is a routine fact rather than a hypothetical. The design decision
@@ -220,7 +221,7 @@ account system, for the reason given above; and ads or analytics, which the game
 
 | Risk | Effect | Response |
 |---|---|---|
-| The APK is older than the code | A marker who installs it sees the September game, not the fixed one | Stated in every document from Week 14 onward. Rebuilding needs Android build support on the machine |
+| The APK in the week folders is older than the code | A marker who installs it sees the September game, not the fixed one | Stated in every document from Week 14 onward. A build of the current source is attached to the v1.0 release on GitHub |
 | One wrong card ends the run | A single mistake costs the whole attempt, which is harsh for a first-time player | Open. The 1.8-second reason is the only mitigation |
 | The theme is carried by rules more than art | A weaker theme score in a presentation | Open. The art, the voice and a briefing screen are not built |
 | No device test | Touch timing, thermals and real frame time are unknown | Open. Every measurement in this submission is editor play mode |

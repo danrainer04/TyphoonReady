@@ -12,7 +12,9 @@
 > The submitted APK has not changed. `Danrainer_Lebii_PT6.apk` is 41,289,245 bytes, built
 > 27 September 2026, and is the same debug build submitted in Weeks 13, 15, 16 and 17. None
 > of the features in the second table below are in it: the level ladder, the level select,
-> the scoreboard and the combo exist in the source, not in the shipped file.
+> the scoreboard and the combo exist in the source, not in the shipped file. A build of the
+> current source, `TyphoonReady_v1.0.apk`, was made on 14 December 2026 and is attached to
+> the v1.0 release on GitHub.
 
 | | |
 |---|---|

@@ -49,11 +49,18 @@ local top-five scoreboard, and offers NEXT LEVEL, RESTART and MENU.
 
 Each week's documents are delivered as PDF, with the Markdown source kept beside them.
 
-**All five APKs are the same build from 27 September 2026.** They predate the Week 15
-time-up fix, the Week 16 HUD change, and the levels, level select, scoreboard and
-request/combo added for the Week 18 build; those changes are in the source and were
-verified in editor play mode, but no APK has been rebuilt since - Android build support
-is not installed for Unity 6000.6.2f1 in this environment.
+**The six APKs in the week folders are all the same build from 27 September 2026.** They
+predate the Week 15 time-up fix, the Week 16 HUD change, and the levels, level select,
+scoreboard and request/combo added for the Week 18 build, because those folders were
+delivered before the project was exported again.
+
+**A current build exists.** `TyphoonReady_v1.0.apk` was built on 14 December 2026 from
+commit 89b06c7 (tag v1.0) with Unity 6000.6.2f1: 63,207,274 bytes, IL2CPP, arm64-v8a,
+minSdk 26, package `com.DefaultCompany.TyphoonReady`, debug-signed, SHA-256
+`82D9FE8933F84E7FB74827607ED6FBDDF4ECC5F28410DFD90DCC7BAFD045150B`. It contains the
+ladder, the level select, the scoreboard and the combo these documents describe. It is
+attached to the v1.0 release on GitHub rather than committed here, because the repository
+ignores `*.apk`:
 
 **Every screenshot in every evidence folder was re-captured on 13 December 2026** from
 the current source in editor play mode, so the pictures show the current UI. They are

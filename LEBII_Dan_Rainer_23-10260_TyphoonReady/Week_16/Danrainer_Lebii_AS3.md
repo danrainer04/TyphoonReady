@@ -115,11 +115,11 @@ unchanged and still in `../Week_15/Evidence/`.
 
 ## 7. Known limitations
 
-- **The APK is older than the code it documents.** `Danrainer_Lebii_AS3.apk` was
-  built on 27 September 2026. It predates both the Week 15 time-up fix and the Week 16
-  HUD change. Both fixes are in the source, both were verified in editor play mode, and
-  no APK has been rebuilt since, so the file in this folder is the game before those two
-  changes.
+- **The APK in this folder is older than the code it documents.** `Danrainer_Lebii_AS3.apk` was
+  built on 27 September 2026. It predates both the Week 15 time-up fix and the Week 16 HUD change.
+  Both fixes are in the source and both were verified in editor play mode. A build of the current
+  source - the ladder, the level select, the scoreboard and both fixes - was made on 14 December
+  2026 from commit 89b06c7 and is attached to the v1.0 release on GitHub.
 - **No device test.** Every measurement and every test ran in the Unity editor at a
   1920x1080 game view. The APK builds and is debug-signed, but it has not been profiled
   or played on a physical phone, so touch latency, thermals and real-device frame times

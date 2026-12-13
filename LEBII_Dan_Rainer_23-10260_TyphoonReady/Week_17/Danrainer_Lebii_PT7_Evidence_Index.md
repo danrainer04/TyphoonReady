@@ -78,8 +78,8 @@ Saying what is missing is part of an honest index.
 
 - No device evidence. Nothing in any week was run on a phone. Every screenshot, log and
   measurement came from Unity editor play mode.
-- No install test. The APK was not rebuilt this week, so no install from a clean state was
-  recorded for the current code.
+- No install test. A build of the current source exists (`TyphoonReady_v1.0.apk`, 14 December
+  2026, attached to the v1.0 release), but no install from a clean state was recorded for it.
 - No timed mock demonstration. Nothing was recorded against a clock.
 - No third-party playtest records. Nobody outside the student has tested the game in a
   recorded session.

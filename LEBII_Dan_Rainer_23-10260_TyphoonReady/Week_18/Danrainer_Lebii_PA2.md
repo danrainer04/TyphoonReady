@@ -30,12 +30,17 @@
 | Build | Danrainer_Lebii_PA2.apk, 41,289,245 bytes, debug-signed, arm64, built 27 September 2026 |
 | Build SHA-256 | c305f50df9962851050ab3724cd7f8f8d4dc01b895af75f074583fd306fef562 |
 
-The build in this folder is the same file that shipped with Weeks 14, 15, 16 and 17. It is dated
-27 September 2026 and it therefore predates the Week 15 time-up fix and the Week 16 HUD change.
-Those two changes are in the source and were verified in editor play mode, but Android build
-support is not installed for this editor version on the development machine, so no APK could be
-rebuilt for this submission. That is stated here rather than glossed, because a marker will
-install this exact file.
+The build in this folder is the same file that shipped with Weeks 14 to 17. It is dated 27
+September 2026 and it therefore predates the Week 15 time-up fix and the Week 16 HUD change, along
+with everything else listed below.
+
+A build of the current source does exist. `TyphoonReady_v1.0.apk` was made on 14 December 2026 from
+commit 89b06c7 with Unity 6000.6.2f1 - 63,207,274 bytes, IL2CPP, arm64-v8a, minSdk 26, package
+`com.DefaultCompany.TyphoonReady`, debug-signed, SHA-256
+`82D9FE8933F84E7FB74827607ED6FBDDF4ECC5F28410DFD90DCC7BAFD045150B` - and is attached to the v1.0
+release on GitHub rather than committed here, because the repository ignores `*.apk`. It contains
+the ladder, the level select, the scoreboard and the combo. It has not been installed on a phone,
+which is the check this package still cannot show.
 
 It also predates everything the game has gained on top of the base loop: the three-level ladder
 (STORM WATCH 55 s / 4 supplies, EVACUATION 50 s / 5, LANDFALL 45 s / 6), the level select scene, the
@@ -63,8 +68,8 @@ Every document is also supplied as Markdown beside the PDF.
 
 | Item | Status |
 |---|---|
-| Repository commit recorded | Yes. The project is committed as 89b06c7 on main and tagged v1.0; the APK was built from 9a3b2fc |
-| Installable build | Present. The 27 September APK; not rebuilt after the Week 15 and Week 16 fixes, and it does not contain the levels or the scoreboard |
+| Repository commit recorded | Yes. The project is committed as 89b06c7 on main and tagged v1.0; the APK in this folder was built from 9a3b2fc |
+| Installable build | Present. The 27 September APK in this folder predates the Week 15 and Week 16 fixes and has no levels or scoreboard; the current build, `TyphoonReady_v1.0.apk` of 14 December 2026, is attached to the v1.0 release |
 | Documentation and evidence index | Done, with paths into Weeks 14 to 17 |
 | Credits, licences and disclosure records | Partly. AI use is disclosed; the GomePixel font and the art have no recorded licence |
 | Presentation | Done, eleven slides, no speaker script |

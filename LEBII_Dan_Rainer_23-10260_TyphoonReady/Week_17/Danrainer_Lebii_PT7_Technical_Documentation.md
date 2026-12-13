@@ -36,8 +36,9 @@ another engine, so there is no shared contribution to disentangle.
 The project is versioned on main. The commit the 27 September APK was built from is 9a3b2fc
 "Initial check-in", dated 23 September 2026. The source this document describes - the eleven
 scripts, the five scenes, the project settings and the six weekly submission folders - is committed
-as 89b06c7 and tagged v1.0, so the code a marker checks out matches the code described here. The APK
-in the week folders remains the older 27 September file and does not carry the later work; the
+as 89b06c7 and tagged v1.0, so the code a marker checks out matches the code described here. A build
+of that source - `TyphoonReady_v1.0.apk`, 14 December 2026 - is attached to the v1.0 release. The
+copy in the week folders remains the older 27 September file and does not carry the later work; the
 per-week documents in Weeks 14 to 18 are the record of what changed.
 
 ## Concept and Theme
@@ -177,7 +178,9 @@ A pick runs through the game like this:
 ## Security
 
 - No accounts, no login, no tokens, no service credentials, and no secrets in the project.
-- No network permission is forced on the Android build, and the game makes no request.
+- The manifest declares `android.permission.INTERNET`, which Unity adds by default. No script in
+  the project makes a network request, so the permission is unused, but it is declared all the same
+  and the game therefore asks for it on install.
 - No personal data is collected, stored or transmitted. There is no analytics and no ad SDK.
 - The persisted values are unvalidated integers: the top-five board, the per-level bests and
   the unlocked rung. A player with a rooted device can edit any of them. They are a personal
@@ -202,11 +205,15 @@ To run from source: open the project folder in Unity 6000.6.2f1, open
 `Assets/Scenes/MainMenu.unity`, and press Play. The build settings list MainMenu, LevelSelect,
 Gameplay and Instructions as enabled, and SampleScene as disabled.
 
-To build for Android, the Android Build Support module has to be installed for this editor
-version. It is not installed on the machine this project was developed on - only Windows
-standalone is - which is why the APK in this folder predates the Week 15 and Week 16 fixes and
-the whole levels-and-scoreboard pass. The project uses the Input System package with the new
-input handling only, and the back action is bound to Esc in the editor.
+To build for Android, the Android Build Support module is needed for this editor version. It is
+installed on the machine this project was developed on, together with the bundled SDK, NDK and
+OpenJDK, so the project exports normally: IL2CPP, arm64-v8a, minSdk 26, targetSdk 36, debug
+keystore, package `com.DefaultCompany.TyphoonReady`. The build of the current source was made on 14
+December 2026 and attached to the v1.0 release (`TyphoonReady_v1.0.apk`, 63,207,274 bytes). The APK
+carried in the week folders is older - it predates the Week 15 and Week 16 fixes and the whole
+levels-and-scoreboard pass - because those folders were delivered before the project was exported
+again. The project uses the Input System package with the new input handling only, and the back
+action is bound to Esc in the editor.
 
 ## Testing
 
@@ -267,10 +274,11 @@ is not a phone, so the numbers compare the two passes with each other and nothin
 
 ## Known Limitations
 
-1. The APK is older than the code. It was built on 27 September 2026, before the Week 15
-   time-up fix, the Week 16 HUD change, and the three-level ladder with its level select and
-   scoreboard. Android build support is not installed on the development machine, so it could
-   not be rebuilt.
+1. The APK in the week folders is older than the code. It was built on 27 September 2026, before
+   the Week 15 time-up fix, the Week 16 HUD change, and the three-level ladder with its level
+   select and scoreboard. A build of the current source exists - `TyphoonReady_v1.0.apk`, 14
+   December 2026, attached to the v1.0 release - but it has not been installed or measured on a
+   phone.
 2. No device test. Every test, measurement and capture came from editor play mode. Touch
    latency, thermals and real-device frame time are unknown.
 3. No Android package name. The identifier is defined for Standalone only, and `companyName`
@@ -284,7 +292,8 @@ is not a phone, so the numbers compare the two passes with each other and nothin
 8. Portrait only. Unusual aspect ratios are letterboxed rather than reflowed.
 9. `SampleScene` is still listed in the build settings, disabled and unused.
 10. No Android package name: the bundle identifier is defined for Standalone only and `companyName`
-    is still `DefaultCompany`, so an Android build would show Unity's default name on the device.
+    is still `DefaultCompany`, so the build installs under Unity's default name,
+    `com.DefaultCompany.TyphoonReady`.
 11. The "ALL LEVELS UNLOCKED" footer on the level select is gold text over a bright
     illustration and reads poorly over the brightest part of the water. Recorded, not fixed.
 

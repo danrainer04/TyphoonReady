@@ -29,7 +29,7 @@
 | Commit description | "Add level ladder, scoreboard, art pass and the Week 13-18 submission bundle", 13 December 2026 |
 | Tags | v1.0, annotated, on 89b06c7 |
 | Version and build | 1.0, Android version code 1 |
-| Android package | Not set. The project defines a bundle identifier for Standalone only (com.DefaultCompany.2D-URP), so an Android build would take Unity's default name derived from the product name. |
+| Android package | Not set. The project defines a bundle identifier for Standalone only (com.DefaultCompany.2D-URP), so the build takes Unity's default name derived from the product name: `com.DefaultCompany.TyphoonReady`. |
 | Build file | Danrainer_Lebii_PT7.apk, 41,289,245 bytes, debug-signed, arm64, built 27 September 2026 |
 | Build SHA-256 | c305f50df9962851050ab3724cd7f8f8d4dc01b895af75f074583fd306fef562 |
 
@@ -80,16 +80,19 @@ last ten seconds.
 ## Release Findings
 
 The readiness review this week found three things that a release candidate is supposed to be
-free of, and none of them could be fixed from this machine.
+free of. Two of them - the stale build and the untagged repository - were closed afterwards, on
+13 and 14 December; the third is recorded as open.
 
-1. The build is older than the code. The APK is the 27 September build. It predates the Week 15
-   time-up fix, the Week 16 HUD cache, and the whole three-level ladder with its level select and
-   scoreboard. Android build support is not installed on the machine used for this project (only
-   Windows standalone is available), so the APK could not be rebuilt for this submission. The
-   changes are in the source and were verified in editor play mode, but they are not in the file a
-   marker would install.
+1. The build was older than the code. The APK in the week folders is the 27 September build: it
+   predates the Week 15 time-up fix, the Week 16 HUD cache, and the whole three-level ladder with
+   its level select and scoreboard. That one is closed. Android build support turned out to be
+   installed for this editor version, and a build of the current source was made on 14 December
+   2026 - `TyphoonReady_v1.0.apk`, 63,207,274 bytes, IL2CPP, arm64-v8a, minSdk 26, debug-signed,
+   SHA-256 `82D9FE8933F84E7FB74827607ED6FBDDF4ECC5F28410DFD90DCC7BAFD045150B` - attached to the
+   v1.0 release on GitHub. What has not happened is the install: it has never been run on a phone.
 2. There is no release identity on the device side. The project has no Android package name and
-   `companyName` is still `DefaultCompany`, so an Android build would show Unity's default name. A
+   `companyName` is still `DefaultCompany`, so the build shows Unity's default name
+   (`com.DefaultCompany.TyphoonReady`) on the device. A
    release candidate should carry a name the device can see.
 3. The repository did not identify this build. That one is now closed: the eleven scripts, the five
    scenes, the project settings and the six submission folders are committed as 89b06c7 on main, and
@@ -104,7 +107,7 @@ after the freeze.
 
 | Check | Result | Evidence |
 |---|---|---|
-| Installs from a clean state | Not verified on a device. The APK was not rebuilt, so this check was not run. | Nothing in this folder |
+| Installs from a clean state | Not verified on a device. A build of the current source exists (`TyphoonReady_v1.0.apk`, 14 December), but no install was recorded. | Nothing in this folder |
 | Launches and shows the menu and instructions | Pass in editor play mode | Week_14: Evidence/E1_main_menu.png, E2_how_to_play.png |
 | Completes the core loop | Pass in editor play mode | Week_15: Evidence/E3_editor_board_start.png, E4_editor_correct_pick.png, E6_editor_win_screen.png |
 | Keeps the saved best score | Pass | Week_15: Evidence/test_logs_final/test_best_score.log |
@@ -118,8 +121,10 @@ after the freeze.
 | Timed mock demonstration | Not recorded | Nothing in this folder |
 
 Conclusion: the game is ready to demonstrate in the editor from source, and the evidence for that
-is in Weeks 14 to 16. It is not yet a ready installable release: the APK on disk is older than the
-code, it has never been run on a phone, and a timed demonstration has not been recorded.
+is in Weeks 14 to 16. A build of the current source now exists - `TyphoonReady_v1.0.apk`, 14
+December 2026, attached to the v1.0 release - so the code can be installed as well as run. What is
+still missing is the phone test: it has never been installed on a device, and no timed
+demonstration has been recorded.
 
 ## Repository
 
